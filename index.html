@@ -331,6 +331,8 @@ figure.step{border-radius:4px}
 .group-h,th{text-transform:none;letter-spacing:0;font-size:.82rem}
 .g-n{border-radius:4px}
 .toast{border-radius:6px}
+@media (max-width:560px){.crow{grid-template-columns:minmax(0,1fr) auto auto;grid-template-areas:"name n st" "bar bar bar";row-gap:6px}
+  .crow>span:first-child{grid-area:name}.crow .n{grid-area:n}.crow .st{grid-area:st}.crow .bar{grid-area:bar}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 
